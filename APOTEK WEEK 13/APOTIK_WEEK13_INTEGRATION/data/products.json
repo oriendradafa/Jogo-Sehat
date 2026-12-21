@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Paracetamol 500mg",
+        "category": "OBAT",
+        "description": "Membantu meredakan demam dan nyeri.",
+        "price": 10000,
+        "icon": "💊",
+        "image": null
+    },
+    {
+        "id": 2,
+        "name": "Vitamin C 500mg",
+        "category": "VITAMIN",
+        "description": "Membantu memenuhi kebutuhan vitamin C.",
+        "price": 25000,
+        "icon": "🍊",
+        "image": null
+    },
+    {
+        "id": 3,
+        "name": "Hand Sanitizer",
+        "category": "KESEHATAN",
+        "description": "Membersihkan tangan dari kuman.",
+        "price": 15000,
+        "icon": "🧴",
+        "image": null
+    },
+    {
+        "id": 4,
+        "name": "Plester Luka",
+        "category": "P3K",
+        "description": "Perlengkapan untuk luka ringan.",
+        "price": 8000,
+        "icon": "🩹",
+        "image": null
+    }
+]
